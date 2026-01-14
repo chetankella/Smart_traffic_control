@@ -1,0 +1,2 @@
+../Core/Src/sound_sensor.c:3:6:SOUND_Init	24	static
+../Core/Src/sound_sensor.c:8:9:SOUND_IsTriggered	16	static

@@ -1,0 +1,4 @@
+../Core/Src/traffic_light.c:3:6:TrafficLight_Init	24	static
+../Core/Src/traffic_light.c:16:6:Light_Red	16	static
+../Core/Src/traffic_light.c:22:6:Light_Yellow	16	static
+../Core/Src/traffic_light.c:28:6:Light_Green	16	static

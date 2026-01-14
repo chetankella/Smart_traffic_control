@@ -1,0 +1,4 @@
+../Core/Src/road.c:3:6:Road_Init	32	static
+../Core/Src/road.c:10:10:Road_GetPriority	16	static
+../Core/Src/road.c:21:6:Road_Green	16	static
+../Core/Src/road.c:25:6:Road_Red	16	static

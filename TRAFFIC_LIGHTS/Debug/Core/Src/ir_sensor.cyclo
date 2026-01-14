@@ -1,0 +1,2 @@
+../Core/Src/ir_sensor.c:3:6:IR_Init	1
+../Core/Src/ir_sensor.c:8:9:IR_IsTriggered	1

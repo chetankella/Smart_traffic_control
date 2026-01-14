@@ -1,0 +1,2 @@
+../Core/Src/sound_sensor.c:3:6:SOUND_Init	1
+../Core/Src/sound_sensor.c:8:9:SOUND_IsTriggered	1

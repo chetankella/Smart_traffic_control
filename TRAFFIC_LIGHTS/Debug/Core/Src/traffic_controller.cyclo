@@ -1,0 +1,6 @@
+../Core/Src/traffic_controller.c:13:8:Get_Ambulance_Road	3
+../Core/Src/traffic_controller.c:23:9:Any_IR_Triggered	4
+../Core/Src/traffic_controller.c:35:6:Smart_Delay_With_Emergency	3
+../Core/Src/traffic_controller.c:56:6:Traffic_Yellow_Transition	2
+../Core/Src/traffic_controller.c:71:6:Traffic_Control	4
+../Core/Src/traffic_controller.c:99:6:Traffic_Control_Hybrid	5
